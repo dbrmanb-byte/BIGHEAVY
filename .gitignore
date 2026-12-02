@@ -10,3 +10,6 @@ ebooks/*.pdf
 # Paid question banks. Public repo — these live in a private bucket.
 content/*/bank.json
 site/
+
+# Moon to Sun ebook build outputs (manuscript + PDF) stay out of the public repo.
+ebooks/moon-to-sun/
