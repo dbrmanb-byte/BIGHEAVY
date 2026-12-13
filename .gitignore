@@ -14,3 +14,5 @@ site/
 # Moon to Sun ebook build outputs (manuscript + PDF) stay out of the public repo.
 ebooks/moon-to-sun/
 ebooks/40-acres/
+# Private authorship records for the paid ebooks stay out of the public repo.
+ebooks/Authorship_Inventory.md
