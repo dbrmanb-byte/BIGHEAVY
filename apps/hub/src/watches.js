@@ -1,0 +1,6 @@
+/* The four watches of Moving Forever from Moon to Sun, in one place for every page that shows them. */
+const W=[
+{n:'First Watch',h:'Midnight to 6 AM',t:'The Womb of Cold Night',a:'Yesterday\u2019s rigid thoughts dissolve before anything new takes shape.',p:'Go to sleep without carrying the day\u2019s unresolved heat. If you wake before sunrise, sit in the dark for two to five minutes and listen before the world wakes.',c:'#3B4270',k:'#F3ECDF'},
+{n:'Second Watch',h:'6 AM to noon',t:'The Turning of the Dawn',a:'Borrowed moonlight gives way to the sun\u2019s own light.',p:'Step into natural morning light within thirty minutes of waking. Name one clear intention before you check any messages.',c:'#EAD9A6',k:'#171B33'},
+{n:'Third Watch',h:'Noon to 6 PM',t:'Peak Solar Manifestation',a:'What was hidden now stands in plain sight, and it\u2019s time to act on it.',p:'At noon, pause for two minutes to line up posture and purpose. Then carry the morning\u2019s clarity into your work.',c:'#E0A52A',k:'#171B33'},
+{n:'Fourth Watch',h:'6 PM to midnight',t:'Sundown and the Sacred Harvest',a:'The day is weighed before the cycle starts again.',p:'At 6 PM, pause for two minutes. Review the day without judgment, forgive every debt, and turn the lights and noise down.',c:'#A65B45',k:'#FBF3EA'}];

@@ -132,9 +132,9 @@ noscript p{font-family:var(--read);font-size:16px;line-height:1.6;color:var(--te
 <header class="rail">
   <a class="brand" href="./"><b>BIGHEAVYINK</b><span>Study apps</span></a>
   <nav class="nav">
-    <a href="./#apps">Apps</a>
+    <a href="./study.html#apps">Apps</a>
     <a href="./coach.html">Find your app</a>
-    <a href="./index.html#ebooks">Ebooks</a>
+    <a href="./study.html#ebooks">Ebooks</a>
     <a href="./pricing.html">Plans</a>
     <a href="./about.html">About</a>
     <a href="./contact.html">Contact</a>
@@ -153,7 +153,7 @@ noscript p{font-family:var(--read);font-size:16px;line-height:1.6;color:var(--te
   <noscript>
     <div class="step">
       <h2>This one needs JavaScript</h2>
-      <p class="q">It runs entirely in your browser — there is no server to ask. With scripts off, the <a href="./#apps">full app list</a> has the same information laid out by hand.</p>
+      <p class="q">It runs entirely in your browser — there is no server to ask. With scripts off, the <a href="./study.html#apps">full app list</a> has the same information laid out by hand.</p>
     </div>
   </noscript>
 </div>
@@ -215,7 +215,7 @@ async function boot() {
   } catch (err) {
     console.error(err);
     steps.innerHTML = `<div class="step"><h2>The catalogue could not load</h2>
-      <p class="q">Refresh the page, or browse <a href="./#apps">the apps</a> directly.</p></div>`;
+      <p class="q">Refresh the page, or browse <a href="./study.html#apps">the apps</a> directly.</p></div>`;
     return;
   }
   render();
@@ -273,7 +273,7 @@ function stepAsk() {
     </div>
     <div class="chips">${FIELDS.map(([label, q]) =>
       `<button class="chip" data-act="chip" data-q="${esc(q)}">${esc(label)}</button>`).join("")}</div>
-    ${noMatch ? `<p class="alsoran">Nothing in the catalogue matches “${esc(S.query)}”. That may well be an exam we have not written yet — <a href="./contact.html">tell us which one</a> and it goes on the list. In the meantime the <a href="./#apps">full directory</a> is ten cards long.</p>` : ""}
+    ${noMatch ? `<p class="alsoran">Nothing in the catalogue matches “${esc(S.query)}”. That may well be an exam we have not written yet — <a href="./contact.html">tell us which one</a> and it goes on the list. In the meantime the <a href="./study.html#apps">full directory</a> is ten cards long.</p>` : ""}
   </div>`;
 }
 
@@ -445,8 +445,8 @@ function stepDo(app) {
     <p class="q">No account, no card. The glossary, the drills, a ten-question set and the planner are open from the first click — set your exam date in the app's Plan tab and it will keep the block count honest for you.</p>
     <div class="actions">
       <a class="cta primary" href="${esc(app.url)}">Open ${esc(app.name)}</a>
-      <a class="cta" href="./index.html#ebooks">See the book</a>
-      <a class="cta" href="./#apps">Browse all ten</a>
+      <a class="cta" href="./study.html#ebooks">See the book</a>
+      <a class="cta" href="./study.html#apps">Browse all ten</a>
     </div>
   </div>`;
 }

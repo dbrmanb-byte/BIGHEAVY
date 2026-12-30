@@ -15,3 +15,12 @@
 
 /*.png
   Cache-Control: public, max-age=31536000, immutable
+
+/front.css
+  Cache-Control: public, max-age=3600
+
+/film/*
+  Cache-Control: public, max-age=86400
+
+/covers/*
+  Cache-Control: public, max-age=86400
