@@ -7,8 +7,8 @@
 <meta name="description" content="Study apps for licensing exams that work offline, two companion books by Anthony James Borum I, and original music on its way.">
 <link rel="canonical" href="https://bigheavyink.com/">
 <script>
-/* The study home page used to live here. Links to its sections, in apps, mail and bookmarks, go on to its new address. */
-if(/^#(apps|plan|ebooks)$/.test(location.hash))location.replace('./study.html'+location.hash);
+/* The study home page used to live here. Links to its sections, in apps, mail and bookmarks, go on to its new address, and so do the account emails' sign-in links. */
+if(/^#(apps$|plan$|ebooks$|(.*&)?(access_token|error)=)/.test(location.hash))location.replace('./study.html'+location.hash);
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
