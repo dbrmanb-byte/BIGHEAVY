@@ -512,7 +512,7 @@
       "url": "/forge-trading/",
       "terms": 120,
       "questions": 90,
-      "ebook": {
+      "ebookRetired": {
         "title": "The Agentic Trading Companion",
         "format": "PDF",
         "price": 4.99,
@@ -526,7 +526,7 @@
     "price": 9.99,
     "currency": "USD",
     "format": "PDF",
-    "count": 11,
+    "count": 10,
     "promos": [
       {
         "id": "ebook1_pro10",

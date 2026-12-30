@@ -37,7 +37,7 @@ SLUGS=$(node -e '
 ')
 COUNT=$(echo "$SLUGS" | wc -w | tr -d ' ')
 
-# Books are sold per title, so a free app can carry one too (forge-trading does).
+# Books are sold per title, so a free app could carry one too.
 BOOKS=$(node -e '
   const r=require("./packages/registry/apps.json");
   process.stdout.write(r.apps.filter(a=>a.ebook&&(a.status==="live"||a.status==="free")).map(a=>a.slug).join(" "));

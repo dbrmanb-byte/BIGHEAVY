@@ -146,7 +146,7 @@ let catalogue = [];   // registry entries, for titles and colours
 async function boot() {
   try {
     const reg = await (await fetch("./apps.json")).json();
-    catalogue = (reg.apps || []).filter(a => a.ebook);
+    catalogue = (reg.apps || []).filter(a => a.ebook || a.ebookRetired);   // ebookRetired: off sale, still downloadable by its buyers
   } catch { /* titles fall back to the slug */ }
 
   if (!window.BH_SUPABASE_URL || !window.BH_SUPABASE_KEY) {
@@ -182,7 +182,7 @@ function renderShelf(owned) {
 
   shelf.innerHTML = owned.map(slug => {
     const a = catalogue.find(x => x.slug === slug) || {};
-    const title = (a.ebook && a.ebook.title) || slug;
+    const title = (a.ebook || a.ebookRetired || {}).title || slug;
     return `<div class="owned" style="--accent:${esc(a.accent || "#EBA83A")}">
       <span class="t">${esc(title)}</span>
       <span class="m">PDF${a.name ? " · " + esc(a.name) : ""}</span>

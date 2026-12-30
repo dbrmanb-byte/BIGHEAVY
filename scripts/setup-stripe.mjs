@@ -77,7 +77,7 @@ async function stripe(method, path, body) {
 
 const reg = JSON.parse(await readFile(join(ROOT, "packages/registry/apps.json"), "utf8"));
 // Pro prices exist only for paid ("live") apps. Books are sold per title, so a
-// free app can still carry one — forge-trading does.
+// free app could carry one too.
 const live = reg.apps.filter(a => a.status === "live");
 const shipped = reg.apps.filter(a => a.status === "live" || a.status === "free");
 
